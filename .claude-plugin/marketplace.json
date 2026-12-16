@@ -38,6 +38,15 @@
       ]
     },
     {
+      "name": "pr-watch",
+      "description": "Monitor PR/MR checks and AI reviews every ten minutes with Orca and Pi on request. Never merge.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "skills/pr-watch"
+      ]
+    },
+    {
       "name": "pr-commits-tidy",
       "description": "Model- or user-invoked PR/MR commit tidying: combines repeated changes, rebases onto the target branch, and pushes with --force-with-lease.",
       "source": "./",
