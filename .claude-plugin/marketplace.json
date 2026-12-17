@@ -39,7 +39,7 @@
     },
     {
       "name": "pr-watch",
-      "description": "Monitor PR/MR checks and AI reviews every ten minutes with Orca and Pi on request. Verify findings and fix, validate, push and resolve discussions as authorized. Never merge.",
+      "description": "On request, wait briefly for PR/MR checks at startup and after pushes, then verify AI reviews. Orca and Pi recheck every ten minutes as fallback. Verify findings and fix, validate, push and resolve discussions as authorized. Never merge.",
       "source": "./",
       "strict": false,
       "skills": [
